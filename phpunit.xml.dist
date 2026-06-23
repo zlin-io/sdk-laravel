@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Minimal, schema-neutral configuration: this package's PHPUnit version floats with the
+  installed Orchestra Testbench (PHPUnit 9 through 13), so we avoid version-specific elements.
+-->
+<phpunit bootstrap="vendor/autoload.php" colors="true">
+    <testsuites>
+        <testsuite name="zlinio-laravel">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
